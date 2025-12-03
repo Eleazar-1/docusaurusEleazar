@@ -90,6 +90,11 @@ const config = {
         },
         items: [
           {
+            to: 'benvinguda-Eleazar',
+            label: 'Benvinguda',
+            position: 'left',
+          },
+          {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',

@@ -28,3 +28,16 @@
       </tr>
     </tbody>
   </table>
+
+  # Contingut amb Markdown
+  ## Contingut amb Markdown
+
+S’ha utilitzat un repositori de GitHub per desplegar en tres plataformes diferents:
+
+1. **GitHub**
+2. **Vercel**
+3. **Netlify**
+
+| GitHub | Vercel | Netlify |
+|--------|--------|---------|
+| ![GitHub](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) | ![Vercel](https://assets.vercel.com/image/upload/front/assets/design/vercel-triangle-black.svg) | ![Netlify](https://www.netlify.com/v3/img/components/logomark.png) |
